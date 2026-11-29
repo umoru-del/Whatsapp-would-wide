@@ -1,0 +1,15 @@
+node_modules/
+.env
+.env.*
+!.env.example
+*.keystore
+*.jks
+local.properties
+.gradle/
+**/build/
+*.apk
+*.aab
+
+gradle-8.9/
+gradle-8.9-bin.zip
+server.log
